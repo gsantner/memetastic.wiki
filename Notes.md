@@ -1,23 +1,23 @@
 ________
 
 ### Announcement: Chatrooms
-Here are the new chat rooms for my FOSS apps:
+Here are the new chat rooms for my FOSS apps. Don't be shy, join and say hello!
+The channels are bridged, so anything said on IRC is visible in Matrix channel too.
 
 #### MemeTastic
 Project: <https://github.com/gsantner/memetastic>  
-IRC: `#memetastic`   ::::::::::::::::::::::::::::  [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=memetastic-anon|?#memetastic)  
-Matrix: `#memetastic:matrix.org`  ::   [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#memetastic:matrix.org)  
+Matrix: [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#memetastic:matrix.org) `#memetastic:matrix.org`  
+IRC: [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc%20%20%20-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=memetastic-anon|?#memetastic) `#memetastic`  
 
 #### Froody
 Project: <https://github.com/froodyapp/froody-android>  
-IRC: `#froodyapp`   ::::::::::::::::::::::::::::  [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=froodyapp-anon|?#froodyapp)  
-Matrix: `#froodyapp:matrix.org`  ::   [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#froodyapp:matrix.org)  
+Matrix: [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#froodyapp:matrix.org) `#froodyapp:matrix.org`  
+IRC: [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc%20%20%20-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=froodyapp-anon|?#froodyapp) `#froodyapp`  
 
 #### dandelion\*
-Project: <https://github.com/diaspora-for-android/dandelion-android>  
-IRC: `##dandelion`   ::::::::::::::::::::::::::::  [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=dandelion-anon|?##dandelion)  
-Matrix: `#dandelion:matrix.org`  ::::   [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#dandelion:matrix.org)  
-
+Project: <https://github.com/diaspora-for-android/dandelion>  
+Matrix: [![Chat - Matrix](https://img.shields.io/badge/chat-on%20matrix-blue.svg)](https://matrix.to/#/#dandelion:matrix.org) `#dandelion:matrix.org`  
+IRC: [![Chat - FreeNode IRC](https://img.shields.io/badge/chat-on%20irc%20%20%20-blue.svg)](https://kiwiirc.com/client/irc.freenode.net/?nick=dandelion-anon|?##dandelion) `##dandelion`  
 
 
 _______
